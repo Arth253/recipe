@@ -296,7 +296,7 @@ Another tapeli:
 6. ½ spoon chilli powder
 7. ½ spoon MDH
 8. ¼spoon spicy masala
-9. Ghor 1 pebble size (Hunstanton beach)
+9. Ghor 1 pebble size
 10. Stir till oil splits
 11. Transfer chori from cooker into tapeli first chori no water
 12. Stir and wait for 2mins then add water
@@ -1129,7 +1129,7 @@ In another pot add oil/ghee start gas mid:
 4. Chopped Badam pista
 5. Saffron
 6. Haldar
-7. Tukmaria (basil seeds) - black seeds mum gives in water
+7. Tukmaria (basil seeds) - black seeds in water
 8. Sugar
 
 **Notes / variations**
